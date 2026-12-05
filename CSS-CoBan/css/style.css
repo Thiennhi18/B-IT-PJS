@@ -1,0 +1,516 @@
+
+/* ==================================
+   THIEN NHI - CSS LEARNING PORTFOLIO
+   ================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #f5f1eb;
+    --white: #fffcf7;
+    --brown: #493628;
+    --dark: #30241d;
+    --gold: #a17b50;
+    --border: #ddcebc;
+    --text: #695747;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--text);
+    font-family: 'Montserrat', Arial, sans-serif;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    color: var(--brown);
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* THANH ĐIỀU HƯỚNG */
+
+header {
+    background-color: var(--dark);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    max-width: 1300px;
+    margin: auto;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #d4ad7b;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav ul a {
+    color: #eadbc9;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: #d4ad7b;
+}
+
+/* TRANG GIỚI THIỆU */
+
+.hero {
+    max-width: 1300px;
+    margin: auto;
+    min-height: 650px;
+    padding: 70px 7%;
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.subtitle {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(42px, 5vw, 76px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 em {
+    color: var(--gold);
+    font-weight: 400;
+}
+
+.hero h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero-content > p {
+    max-width: 550px;
+    margin-bottom: 20px;
+}
+
+.personal-info {
+    border-left: 3px solid var(--gold);
+    padding-left: 18px;
+    margin: 25px 0;
+    font-size: 13px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn, .btn-outline {
+    display: inline-block;
+    padding: 13px 24px;
+    border: 1px solid var(--brown);
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn {
+    background-color: var(--brown);
+    color: white;
+}
+
+.btn-outline {
+    color: var(--brown);
+}
+
+.btn:hover, .btn-outline:hover {
+    background-color: #826044;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border: 10px solid white;
+    border-radius: 160px 160px 12px 12px;
+    box-shadow: 15px 15px 0 #dfd1c0;
+}
+
+.hero-image span {
+    display: block;
+    margin-top: 30px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: var(--gold);
+}
+
+/* THỐNG KÊ */
+
+.statistics {
+    background-color: #e9dece;
+    padding: 35px 7%;
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    gap: 20px;
+}
+
+.statistics h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 48px;
+}
+
+.statistics p {
+    font-size: 13px;
+}
+
+/* ĐỊNH DẠNG CHUNG */
+
+.section {
+    max-width: 1300px;
+    margin: auto;
+    padding: 75px 7%;
+}
+
+.section-label {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.section-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.4;
+    margin: 15px 0 30px;
+}
+
+.section-description {
+    margin-bottom: 30px;
+}
+
+/* GIỚI THIỆU LAB */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-grid img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 10px 10px 0 #e2d4c2;
+}
+
+.about-grid h3 {
+    margin-bottom: 15px;
+}
+
+.about-grid p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* DANH SÁCH BÀI TẬP */
+
+.exercise-section {
+    background-color: var(--white);
+    max-width: none;
+}
+
+.group-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    margin: 35px 0 20px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+}
+
+.exercise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.exercise-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--white);
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    transition: all 0.3s ease;
+}
+
+.exercise-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    background-color: #fff4e6;
+    box-shadow: 0 12px 25px rgba(73, 54, 40, 0.12);
+}
+
+.exercise-card span {
+    font-size: 11px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.exercise-card h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 23px;
+    line-height: 1.4;
+    margin: 12px 0;
+}
+
+.exercise-card p {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.exercise-card small {
+    margin-top: auto;
+    color: #8b5e34;
+    font-weight: 600;
+}
+
+/* KIẾN THỨC VÀ KỸ NĂNG */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 28px;
+    border-radius: 8px;
+    border-top: 3px solid var(--gold);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.skill-card span {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 35px;
+    color: var(--gold);
+}
+
+.skill-card h3 {
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+.skill-card p {
+    font-size: 13px;
+}
+
+/* ỨNG DỤNG THƯƠNG MẠI ĐIỆN TỬ */
+
+.ecommerce {
+    background-color: #e9dece;
+    max-width: none;
+}
+
+.application-card {
+    padding: 25px;
+    border: 1px solid #bfa689;
+    border-radius: 8px;
+}
+
+.application-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.application-card p {
+    font-size: 14px;
+}
+
+/* TỰ ĐÁNH GIÁ */
+
+.reflection-box {
+    background-color: var(--white);
+    border-left: 5px solid var(--gold);
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(73, 54, 40, 0.06);
+}
+
+.reflection-box p {
+    text-align: justify;
+    text-indent: 35px;
+    line-height: 2;
+}
+
+/* CHÂN TRANG */
+
+footer {
+    background-color: var(--dark);
+    color: #e9dece;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 42px;
+    color: #d4ad7b;
+    letter-spacing: 5px;
+}
+
+footer p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+footer a {
+    display: inline-block;
+    color: #d4ad7b;
+    margin: 10px;
+    font-size: 13px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.copyright {
+    border-top: 1px solid #695747;
+    padding-top: 20px;
+}
+
+/* RESPONSIVE - MÁY TÍNH BẢNG */
+
+@media (max-width: 900px) {
+
+    .hero {
+        gap: 30px;
+        min-height: auto;
+    }
+
+    .exercise-grid,
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+}
+
+/* RESPONSIVE - ĐIỆN THOẠI */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul a {
+        font-size: 11px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+    }
+
+    .hero-image {
+        max-width: 260px;
+        margin: auto;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .statistics h2 {
+        font-size: 32px;
+    }
+
+    .statistics p {
+        font-size: 11px;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .about-grid,
+    .exercise-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reflection-box {
+        padding: 22px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        text-align: center;
+    }
+}

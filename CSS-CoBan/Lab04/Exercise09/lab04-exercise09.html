@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.9 - CSS Box Model</title>
+
+    <style>
+        /* CSS Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #493628;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            background-color: white;
+            width: 300px;
+            padding: 25px;
+            margin: 15px;
+            border: 2px solid #c9b8a5;
+            border-radius: 12px;
+        }
+
+        .product h2 {
+            color: #493628;
+            margin-bottom: 15px;
+        }
+
+        .product p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .price {
+            color: #b53636;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .special {
+            border: 4px solid #c58b47;
+            background-color: #fff0d9;
+            padding: 35px;
+        }
+
+        button {
+            background-color: #493628;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #c58b47;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            border-top: 2px solid #c9b8a5;
+            color: #695747;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="container">
+
+        <div class="product special">
+            <h2>Fujifilm X-T2</h2>
+            <p>Thiết kế vintage, dành cho người yêu nhiếp ảnh.</p>
+            <p class="price">12.500.000 VNĐ</p>
+            <button>Mua ngay</button>
+        </div>
+
+        <div class="product">
+            <h2>Sony A6400</h2>
+            <p>Phù hợp với nhu cầu chụp ảnh và quay video.</p>
+            <p class="price">18.500.000 VNĐ</p>
+            <button>Mua ngay</button>
+        </div>
+
+        <div class="product">
+            <h2>Canon EOS M50</h2>
+            <p>Lựa chọn dành cho người mới học nhiếp ảnh.</p>
+            <p class="price">10.500.000 VNĐ</p>
+            <button>Mua ngay</button>
+        </div>
+
+    </div>
+
+    <footer>
+        Capture Your Beautiful Moments
+    </footer>
+
+</body>
+</html>

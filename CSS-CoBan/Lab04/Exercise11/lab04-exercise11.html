@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.11 - CSS Font Sizes</title>
+
+    <style>
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        h1 {
+            font-size: 36px;
+            color: #493628;
+            text-align: center;
+        }
+
+        .product {
+            background-color: white;
+            padding: 30px;
+            border: 1px solid #c9b8a5;
+            border-radius: 12px;
+            max-width: 800px;
+            margin: auto;
+            font-size: 20px;
+        }
+
+        /* Kích thước cố định */
+        .title {
+            font-size: 32px;
+            color: #493628;
+        }
+
+        /* Kích thước theo phần tử gốc */
+        .price {
+            font-size: 1.5rem;
+            color: #b53636;
+            font-weight: bold;
+        }
+
+        /* Kích thước theo phần tử cha */
+        .description {
+            font-size: 1em;
+            color: #695747;
+        }
+
+        /* Kích thước theo phần trăm */
+        .note {
+            font-size: 80%;
+            color: gray;
+        }
+
+        .slogan {
+            font-size: 1.25rem;
+            text-align: center;
+            color: #8b5e34;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="product">
+
+        <h2 class="title">Fujifilm X-T2</h2>
+
+        <p class="price">12.500.000 VNĐ</p>
+
+        <p class="description">
+            Khám phá vẻ đẹp nhiếp ảnh với
+            thiết kế cổ điển và phong cách vintage.
+        </p>
+
+        <p class="note">
+            Giá bán chỉ mang tính chất minh họa.
+        </p>
+
+        <hr>
+
+        <h3>So sánh kích thước chữ</h3>
+
+        <p style="font-size: 16px;">Font size: 16px</p>
+
+        <p style="font-size: 1.5rem;">Font size: 1.5rem</p>
+
+        <p style="font-size: 1.5em;">Font size: 1.5em</p>
+
+        <p style="font-size: 150%;">Font size: 150%</p>
+
+    </div>
+
+    <p class="slogan">
+        Capture Your Beautiful Moments
+    </p>
+
+</body>
+</html>

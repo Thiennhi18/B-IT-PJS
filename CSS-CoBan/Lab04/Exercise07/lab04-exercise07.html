@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.7 - Contextual Selectors</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            padding: 25px;
+        }
+
+        h1 {
+            color: #493628;
+            text-align: center;
+        }
+
+        .product {
+            background-color: white;
+            border: 1px solid #c9b8a5;
+            border-radius: 12px;
+            padding: 30px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        /* Descendant Selector */
+        .product p {
+            color: #695747;
+        }
+
+        /* Child Selector */
+        .product > h2 {
+            color: #493628;
+            font-size: 30px;
+        }
+
+        /* Adjacent Sibling Selector */
+        .product h2 + p {
+            color: #b53636;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* General Sibling Selector */
+        .product h3 ~ p {
+            background-color: #fff0d9;
+            padding: 12px;
+            border-left: 4px solid #c58b47;
+        }
+
+        .description {
+            background-color: #f5f1eb;
+            padding: 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="product">
+
+        <h2>Fujifilm X-T2</h2>
+
+        <p>12.500.000 VNĐ</p>
+
+        <div class="description">
+
+            <p>
+                Fujifilm X-T2 là dòng máy ảnh mirrorless
+                mang phong cách thiết kế cổ điển,
+                phù hợp với những người yêu nhiếp ảnh.
+            </p>
+
+        </div>
+
+        <h3>Đặc điểm nổi bật</h3>
+
+        <p>Thiết kế nhỏ gọn, mang phong cách vintage.</p>
+
+        <p>Hỗ trợ thay đổi ống kính linh hoạt.</p>
+
+        <p>Phù hợp với nhiếp ảnh đường phố và du lịch.</p>
+
+        <p>Trải nghiệm điều khiển máy ảnh trực quan.</p>
+
+    </div>
+
+    <p>Khám phá thế giới qua từng khung hình.</p>
+
+</body>
+</html>

@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.6 - Pseudo Selectors and Lists</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #493628;
+            padding: 15px;
+        }
+
+        /* Định dạng danh sách menu */
+        ul.menu {
+            list-style-type: none;
+            background-color: #493628;
+            padding: 0;
+            text-align: center;
+        }
+
+        .menu li {
+            display: inline-block;
+        }
+
+        .menu li a {
+            display: block;
+            padding: 18px 20px;
+            text-decoration: none;
+        }
+
+        /* Liên kết chưa truy cập */
+        .menu a:link {
+            color: white;
+        }
+
+        /* Liên kết đã truy cập */
+        .menu a:visited {
+            color: #e6c6a0;
+        }
+
+        /* Khi rê chuột */
+        .menu a:hover {
+            background-color: #c58b47;
+            color: white;
+        }
+
+        /* Khi nhấn chuột */
+        .menu a:active {
+            background-color: #a0522d;
+        }
+
+        .product {
+            background-color: white;
+            border-radius: 12px;
+            margin: 25px;
+            padding: 25px;
+            border: 1px solid #c9b8a5;
+        }
+
+        .price {
+            color: #b53636;
+            font-weight: bold;
+        }
+
+        .buy-button {
+            background-color: #493628;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Hiệu ứng hover cho nút mua */
+        .buy-button:hover {
+            background-color: #c58b47;
+            transform: scale(1.05);
+        }
+
+        .buy-button:active {
+            background-color: #a0522d;
+        }
+
+        section {
+            margin: 25px;
+        }
+
+        .services li:first-child {
+            color: #8b5e34;
+            font-weight: bold;
+        }
+
+        .services li:nth-child(2) {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <ul class="menu">
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#products">Máy ảnh</a></li>
+        <li><a href="#sale">Ưu đãi</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+    </ul>
+
+    <section id="home">
+        <h2>Capture Your Beautiful Moments</h2>
+        <p>Lưu giữ những khoảnh khắc đáng nhớ.</p>
+    </section>
+
+    <div class="product" id="products">
+
+        <h2>Fujifilm X-T2</h2>
+
+        <p>Phong cách cổ điển dành cho người yêu nhiếp ảnh.</p>
+
+        <p class="price">12.500.000 VNĐ</p>
+
+        <button class="buy-button">Mua ngay</button>
+
+    </div>
+
+    <section id="sale">
+
+        <h2>Ưu đãi dành cho khách hàng</h2>
+
+        <ol class="services">
+            <li>Tư vấn máy ảnh miễn phí</li>
+            <li>Miễn phí vận chuyển</li>
+            <li>Hỗ trợ kỹ thuật sau khi mua</li>
+        </ol>
+
+    </section>
+
+    <section id="contact">
+        <h2>Liên hệ cửa hàng</h2>
+        <p>THIEN NHI CAMERA STORE</p>
+    </section>
+
+</body>
+</html>

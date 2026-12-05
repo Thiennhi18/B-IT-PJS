@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.13 - CSS Paragraphs</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #493628;
+            text-align: center;
+
+            /* Chuyển thành chữ in hoa */
+            text-transform: uppercase;
+
+            /* Khoảng cách giữa các ký tự */
+            letter-spacing: 3px;
+
+            /* Tạo bóng chữ */
+            text-shadow: 2px 2px 3px #c9b8a5;
+        }
+
+        .article {
+            background-color: white;
+            max-width: 800px;
+            margin: auto;
+            padding: 35px;
+            border-radius: 12px;
+            border: 1px solid #c9b8a5;
+        }
+
+        h2 {
+            color: #493628;
+        }
+
+        .intro {
+            /* Căn đều hai bên */
+            text-align: justify;
+
+            /* Thụt đầu dòng */
+            text-indent: 40px;
+
+            /* Khoảng cách giữa các dòng */
+            line-height: 1.8;
+
+            color: #695747;
+        }
+
+        .center {
+            text-align: center;
+            color: #8b5e34;
+        }
+
+        .left {
+            text-align: left;
+        }
+
+        .right {
+            text-align: right;
+        }
+
+        .spacing {
+            letter-spacing: 2px;
+            word-spacing: 5px;
+            line-height: 2;
+        }
+
+        .uppercase {
+            text-transform: uppercase;
+            color: #493628;
+            font-weight: bold;
+        }
+
+        .quote {
+            font-family: Georgia, serif;
+            font-size: 25px;
+            font-style: italic;
+            text-align: center;
+            color: #8b5e34;
+            line-height: 1.6;
+            text-shadow: 1px 1px 2px #c9b8a5;
+            background-color: #fff0d9;
+            padding: 25px;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            color: #695747;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Thien Nhi Camera Store</h1>
+
+    <div class="article">
+
+        <img src="../../images/camera.jpg"
+             alt="Máy ảnh Fujifilm X-T2">
+
+        <h2>Nhiếp ảnh - Nghệ thuật lưu giữ thời gian</h2>
+
+        <p class="intro">
+            Nhiếp ảnh không chỉ đơn thuần là việc ghi lại
+            hình ảnh mà còn là cách lưu giữ cảm xúc,
+            câu chuyện và những khoảnh khắc đáng nhớ
+            trong cuộc sống. Mỗi bức ảnh đều mang một
+            ý nghĩa riêng, giúp chúng ta nhìn lại những
+            kỷ niệm đã đi qua.
+        </p>
+
+        <p class="intro">
+            Với niềm đam mê nhiếp ảnh, THIEN NHI CAMERA
+            STORE mong muốn mang đến những chiếc máy ảnh
+            phù hợp để mỗi người có thể tự do sáng tạo
+            và ghi lại vẻ đẹp của thế giới theo cách
+            riêng của mình.
+        </p>
+
+        <hr>
+
+        <h2>Thực hành căn chỉnh văn bản</h2>
+
+        <p class="left">Văn bản được căn trái.</p>
+
+        <p class="center">Văn bản được căn giữa.</p>
+
+        <p class="right">Văn bản được căn phải.</p>
+
+        <h2>Khoảng cách và chuyển đổi chữ</h2>
+
+        <p class="spacing">
+            Capture Your Beautiful Moments.
+        </p>
+
+        <p class="uppercase">
+            Photography is my passion.
+        </p>
+
+        <p class="quote">
+            Life is like a camera.
+            Focus on what matters.
+        </p>
+
+    </div>
+
+    <footer>
+        Copyright 2026 - THIEN NHI CAMERA STORE
+    </footer>
+
+</body>
+</html>

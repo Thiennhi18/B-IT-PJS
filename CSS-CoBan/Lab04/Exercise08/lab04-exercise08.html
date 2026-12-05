@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.8 - CSS Cascade</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            padding: 25px;
+        }
+
+        h1 {
+            color: #493628;
+            text-align: center;
+        }
+
+        .product {
+            background-color: white;
+            border: 1px solid #c9b8a5;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px;
+        }
+
+        /* Element Selector */
+        p {
+            color: green;
+        }
+
+        /* Cùng độ ưu tiên, quy tắc sau được áp dụng */
+        p {
+            color: blue;
+        }
+
+        /* Class Selector */
+        .price {
+            color: brown;
+            font-weight: bold;
+        }
+
+        /* ID Selector */
+        #special-price {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="product">
+        <h2>Fujifilm X-T2</h2>
+        <p>Máy ảnh mang phong cách cổ điển.</p>
+        <p class="price" id="special-price">
+            12.500.000 VNĐ
+        </p>
+        <p>Áp dụng bộ chọn ID.</p>
+    </div>
+
+    <div class="product">
+        <h2>Sony A6400</h2>
+        <p>Phù hợp chụp ảnh và quay video.</p>
+        <p class="price">18.500.000 VNĐ</p>
+        <p>Áp dụng bộ chọn Class.</p>
+    </div>
+
+    <div class="product">
+        <h2>Canon EOS M50</h2>
+        <p>Phù hợp với người mới học nhiếp ảnh.</p>
+        <p class="price" style="color: purple;">
+            10.500.000 VNĐ
+        </p>
+        <p>Áp dụng Inline CSS.</p>
+    </div>
+
+</body>
+</html>

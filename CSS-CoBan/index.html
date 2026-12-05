@@ -1,13 +1,462 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>CSS Cơ Bản</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiên Nhi | CSS Learning Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <h1>Bài thực hành CSS cơ bản</h1>
-    <p>Họ và tên: Nguyễn Thanh Thiên Nhi</p>
-    <p>MSSV: 88252020458</p>
-    <p>Trường Đại học Kinh tế TP.HCM</p>
+
+    <!-- THANH ĐIỀU HƯỚNG -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">NHI<span>.</span></a>
+
+            <ul>
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#exercises">Bài tập</a></li>
+                <li><a href="#skills">Kiến thức</a></li>
+                <li><a href="#reflection">Tổng kết</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- THÔNG TIN CÁ NHÂN -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="subtitle">
+                UEH / WEB DEVELOPMENT / LAB 04
+            </span>
+
+            <h1>Nguyễn Thanh<br><em>Thiên Nhi.</em></h1>
+
+            <h3>Student & Photography Lover</h3>
+
+            <p>
+                Khám phá vẻ đẹp của thiết kế website
+                qua từng dòng CSS, kết hợp niềm đam mê
+                nhiếp ảnh và công nghệ.
+            </p>
+
+            <div class="personal-info">
+                <p><strong>MSSV:</strong> 88252020458</p>
+
+                <p><strong>Trường:</strong>
+                    Đại học Kinh tế TP.HCM (UEH)
+                </p>
+
+                <p><strong>Môn học:</strong>
+                    Phát triển ứng dụng TMĐT
+                </p>
+
+                <p><strong>Lớp học phần:</strong>
+                    Điền mã lớp học phần
+                </p>
+
+                <p><strong>Giảng viên:</strong>
+                    TS. Nguyễn Mạnh Tuấn
+                </p>
+            </div>
+
+            <div class="hero-buttons">
+
+                <a href="#exercises" class="btn">
+                    Khám phá bài tập
+                </a>
+
+                <a href="https://github.com/Thiennhi18"
+                   class="btn-outline"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub cá nhân
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="images/avatar.jpg"
+                 alt="Ảnh đại diện Thiên Nhi">
+            <span>Creative mind. Curious soul.</span>
+        </div>
+
+    </section>
+
+    <!-- THỐNG KÊ -->
+    <section class="statistics">
+
+        <div>
+            <h2>13</h2>
+            <p>Exercises</p>
+        </div>
+
+        <div>
+            <h2>04</h2>
+            <p>Nhóm kiến thức</p>
+        </div>
+
+        <div>
+            <h2>01</h2>
+            <p>Portfolio cá nhân</p>
+        </div>
+
+    </section>
+
+    <!-- GIỚI THIỆU LAB -->
+    <section class="section" id="about">
+
+        <span class="section-label">01 / ABOUT THE LAB</span>
+
+        <h2 class="section-title">
+            Hành trình khám phá CSS
+        </h2>
+
+        <div class="about-grid">
+
+            <img src="images/camera.jpg"
+                 alt="Máy ảnh Fujifilm X-T2">
+
+            <div>
+                <h3>Introduction to CSS – Lab 04</h3>
+
+                <p>
+                    Lab 04 giúp em tìm hiểu cách sử dụng
+                    CSS để chuyển đổi một tài liệu HTML
+                    đơn giản thành giao diện website
+                    có bố cục rõ ràng, màu sắc hài hòa
+                    và dễ sử dụng.
+                </p>
+
+                <p>
+                    Em lựa chọn chủ đề cửa hàng máy ảnh
+                    để kết hợp kiến thức lập trình với
+                    sở thích nhiếp ảnh. Các bài tập được
+                    xây dựng theo hướng ứng dụng vào
+                    thiết kế website thương mại điện tử.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DANH SÁCH EXERCISE -->
+    <section class="section exercise-section" id="exercises">
+
+        <span class="section-label">02 / MY EXERCISES</span>
+
+        <h2 class="section-title">
+            Thư viện bài thực hành
+        </h2>
+
+        <p class="section-description">
+            Tổng hợp 13 Exercise thuộc Lab 04 –
+            Introduction to CSS.
+        </p>
+
+        <h3 class="group-title">01. CSS Foundations</h3>
+
+        <div class="exercise-grid">
+
+            <a class="exercise-card"
+               href="Lab04/Exercise01/lab04-exercise01.html">
+                <span>EXERCISE 4.1</span>
+                <h3>Adding Styles</h3>
+                <p>Định dạng giao diện với Inline CSS.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+            <a class="exercise-card"
+               href="Lab04/Exercise02/lab04-exercise02.html">
+                <span>EXERCISE 4.2</span>
+                <h3>Embedded Style Sheets</h3>
+                <p>Khai báo CSS trong thẻ style.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+            <a class="exercise-card"
+               href="Lab04/Exercise03/lab04-exercise03.html">
+                <span>EXERCISE 4.3</span>
+                <h3>External Style Sheets</h3>
+                <p>Liên kết HTML với file CSS riêng.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+        </div>
+
+        <h3 class="group-title">02. CSS Selectors</h3>
+
+        <div class="exercise-grid">
+
+            <a class="exercise-card"
+               href="Lab04/Exercise04/lab04-exercise04.html">
+                <span>EXERCISE 4.4</span>
+                <h3>Element, Class and ID</h3>
+                <p>Định dạng danh sách máy ảnh.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+            <a class="exercise-card"
+               href="Lab04/Exercise05/lab04-exercise05.html">
+                <span>EXERCISE 4.5</span>
+                <h3>Attribute Selectors</h3>
+                <p>Thiết kế biểu mẫu tư vấn khách hàng.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+            <a class="exercise-card"
+               href="Lab04/Exercise06/lab04-exercise06.html">
+                <span>EXERCISE 4.6</span>
+                <h3>Pseudo Selectors and Lists</h3>
+                <p>Menu điều hướng và hiệu ứng hover.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+            <a class="exercise-card"
+               href="Lab04/Exercise07/lab04-exercise07.html">
+                <span>EXERCISE 4.7</span>
+                <h3>Contextual Selectors</h3>
+                <p>Định dạng trang chi tiết sản phẩm.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+        </div>
+
+        <h3 class="group-title">03. Layout & Background</h3>
+
+        <div class="exercise-grid">
+
+            <a class="exercise-card"
+               href="Lab04/Exercise08/lab04-exercise08.html">
+                <span>EXERCISE 4.8</span>
+                <h3>CSS Cascade</h3>
+                <p>Thứ tự ưu tiên và Specificity.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+            <a class="exercise-card"
+               href="Lab04/Exercise09/lab04-exercise09.html">
+                <span>EXERCISE 4.9</span>
+                <h3>CSS Box Model</h3>
+                <p>Border, Margin, Padding và CSS Reset.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+            <a class="exercise-card"
+               href="Lab04/Exercise10/lab04-exercise10.html">
+                <span>EXERCISE 4.10</span>
+                <h3>Background Style</h3>
+                <p>Hình nền, banner và CSS Sprite.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+        </div>
+
+        <h3 class="group-title">04. Typography</h3>
+
+        <div class="exercise-grid">
+
+            <a class="exercise-card"
+               href="Lab04/Exercise11/lab04-exercise11.html">
+                <span>EXERCISE 4.11</span>
+                <h3>CSS Font Sizes</h3>
+                <p>Kích thước chữ với px, rem, em và %.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+            <a class="exercise-card"
+               href="Lab04/Exercise12/lab04-exercise12.html">
+                <span>EXERCISE 4.12</span>
+                <h3>CSS Fonts</h3>
+                <p>Font chữ và Google Fonts.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+            <a class="exercise-card"
+               href="Lab04/Exercise13/lab04-exercise13.html">
+                <span>EXERCISE 4.13</span>
+                <h3>CSS Paragraphs</h3>
+                <p>Căn lề, giãn dòng và định dạng văn bản.</p>
+                <small>Xem bài thực hành ↗</small>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- KIẾN THỨC ĐÃ HỌC -->
+    <section class="section" id="skills">
+
+        <span class="section-label">03 / KNOWLEDGE & SKILLS</span>
+
+        <h2 class="section-title">
+            Kiến thức và kỹ năng đạt được
+        </h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <span>01</span>
+                <h3>CSS Foundations</h3>
+                <p>
+                    Biết sử dụng CSS nội tuyến, CSS nhúng
+                    và CSS bên ngoài để định dạng HTML.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <span>02</span>
+                <h3>CSS Selectors</h3>
+                <p>
+                    Lựa chọn và định dạng phần tử thông qua
+                    element, class, ID và các bộ chọn nâng cao.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <span>03</span>
+                <h3>Cascade & Specificity</h3>
+                <p>
+                    Hiểu cách trình duyệt xác định quy tắc
+                    CSS được ưu tiên khi có nhiều khai báo.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <span>04</span>
+                <h3>CSS Box Model</h3>
+                <p>
+                    Kiểm soát khoảng cách, đường viền
+                    và kích thước của các phần tử.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <span>05</span>
+                <h3>Background & Images</h3>
+                <p>
+                    Thiết kế hình nền, banner và sử dụng
+                    CSS Sprite để hiển thị biểu tượng.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <span>06</span>
+                <h3>Typography</h3>
+                <p>
+                    Thiết lập font chữ, kích thước,
+                    căn chỉnh và khoảng cách văn bản.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ỨNG DỤNG THƯƠNG MẠI ĐIỆN TỬ -->
+    <section class="section ecommerce">
+
+        <span class="section-label">04 / E-COMMERCE APPLICATION</span>
+
+        <h2 class="section-title">
+            Ứng dụng vào thương mại điện tử
+        </h2>
+
+        <div class="skills-grid">
+
+            <div class="application-card">
+                <h3>01. Giao diện sản phẩm</h3>
+                <p>
+                    Thiết kế thẻ sản phẩm đẹp mắt,
+                    làm nổi bật giá bán và thông tin máy ảnh.
+                </p>
+            </div>
+
+            <div class="application-card">
+                <h3>02. Trải nghiệm mua hàng</h3>
+                <p>
+                    Tạo menu điều hướng, nút mua hàng
+                    và hiệu ứng tương tác trực quan.
+                </p>
+            </div>
+
+            <div class="application-card">
+                <h3>03. Nhận diện thương hiệu</h3>
+                <p>
+                    Xây dựng hệ thống màu sắc, hình ảnh
+                    và kiểu chữ đồng nhất cho cửa hàng.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TỰ ĐÁNH GIÁ -->
+    <section class="section" id="reflection">
+
+        <span class="section-label">05 / SELF-REFLECTION</span>
+
+        <h2 class="section-title">
+            Nhìn lại hành trình học tập
+        </h2>
+
+        <div class="reflection-box">
+
+            <p>
+                Qua Lab 04, em hiểu rõ cách CSS định dạng
+                giao diện và nâng cao trải nghiệm người dùng.
+                Em đã thực hành các bộ chọn, nguyên tắc
+                Cascade, Box Model, hình nền và kiểu chữ.
+                Trong đó, Exercise 4.10 là bài khó nhất
+                vì em gặp khó khăn khi quản lý đường dẫn
+                hình ảnh và sử dụng CSS Sprite.
+                Tuy nhiên, quá trình sửa lỗi giúp em hiểu
+                rõ hơn cách tổ chức tài nguyên website.
+                Những kiến thức này có thể áp dụng vào
+                việc thiết kế thẻ sản phẩm, menu điều hướng
+                và nút mua hàng trên website thương mại điện tử.
+                Trong thời gian tới, em muốn cải thiện kỹ năng
+                thiết kế responsive và xây dựng giao diện
+                có tính thẩm mỹ, nhất quán và dễ sử dụng hơn.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CHÂN TRANG -->
+    <footer>
+
+        <h2>NHI.</h2>
+
+        <p>Every picture tells a story.</p>
+
+        <p>Nguyễn Thanh Thiên Nhi | UEH</p>
+
+        <a href="https://github.com/Thiennhi18/B-IT-PJS"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub Repository
+        </a>
+
+        <a href="#home">Về đầu trang ↑</a>
+
+        <p class="copyright">
+            © 2026 Thiên Nhi – CSS Learning Portfolio.
+        </p>
+
+    </footer>
+
 </body>
 </html>

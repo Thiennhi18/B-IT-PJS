@@ -1,0 +1,18 @@
+
+body {
+    background-color: lavender;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: purple;
+}
+
+p {
+    color: darkgreen;
+    font-size: 18px;
+}

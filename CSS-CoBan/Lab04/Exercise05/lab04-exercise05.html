@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.5 - Attribute Selectors</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #530c45;
+            text-align: center;
+        }
+
+        .form-box {
+            background-color: white;
+            padding: 25px;
+            max-width: 500px;
+            margin: auto;
+            border-radius: 12px;
+        }
+
+        input, select {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            box-sizing: border-box;
+            border-radius: 5px;
+        }
+
+        /* Bộ chọn thuộc tính chính xác */
+        input[type="text"] {
+            border: 2px solid #c58b47;
+        }
+
+        input[type="email"] {
+            border: 2px solid green;
+        }
+
+        input[type="tel"] {
+            border: 2px solid #8b7355;
+        }
+
+        /* Bộ chọn thuộc tính disabled */
+        input[disabled] {
+            background-color: #eeeeee;
+        }
+
+        /* Giá trị bắt đầu bằng https */
+        a[href^="https"] {
+            color: #3e2a32;
+        }
+
+        /* Giá trị kết thúc bằng .pdf */
+        a[href$=".pdf"] {
+            color: red;
+        }
+
+        /* Giá trị chứa từ fujifilm */
+        a[href*="fujifilm"] {
+            font-weight: bold;
+        }
+
+        input[type="submit"] {
+            background-color: #493628;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="form-box">
+
+        <h2>Đăng ký tư vấn máy ảnh</h2>
+
+        <form onsubmit="return false;">
+
+            <input type="text"
+                   placeholder="Họ và tên" required>
+
+            <input type="email"
+                   placeholder="Email" required>
+
+            <input type="tel"
+                   placeholder="Số điện thoại">
+
+            <select>
+                <option>Chọn máy ảnh yêu thích</option>
+                <option>Fujifilm X-T2</option>
+                <option>Sony A6400</option>
+                <option>Canon EOS M50</option>
+            </select>
+
+            <input type="text"
+                   value="Tư vấn miễn phí" disabled>
+
+            <input type="submit"
+                   value="Đăng ký tư vấn">
+
+        </form>
+
+        <h3>Thương hiệu máy ảnh</h3>
+
+        <p>
+            <a href="https://www.fujifilm.com">
+                Fujifilm
+            </a>
+        </p>
+
+        <p>
+            <a href="https://www.sony.com">
+                Sony
+            </a>
+        </p>
+
+        <p>
+            <a href="https://www.canon.com">
+                Canon
+            </a>
+        </p>
+
+        <p>
+            <a href="catalog.pdf" onclick="return false;">
+                Catalogue máy ảnh (PDF minh họa)
+            </a>
+        </p>
+
+    </div>
+
+</body>
+</html>
