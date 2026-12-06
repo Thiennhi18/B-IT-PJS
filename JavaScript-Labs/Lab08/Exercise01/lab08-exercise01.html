@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 8.1 - Enabling/Disabling JavaScript</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #493628;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border: 1px solid #c9b8a5;
+            border-radius: 12px;
+        }
+
+        button {
+            background-color: #493628;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        #status {
+            color: green;
+            font-weight: bold;
+        }
+
+        noscript {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="container">
+
+        <h2>Exercise 8.1</h2>
+
+        <h3>Enabling/Disabling JavaScript</h3>
+
+        <p>Nguyễn Thanh Thiên Nhi</p>
+
+        <p>MSSV: 88252020458</p>
+
+        <p id="status"></p>
+
+        <script>
+            document.getElementById("status").textContent =
+                "JavaScript đang được bật!";
+        </script>
+
+        <noscript>
+            JavaScript đang bị tắt.
+            Vui lòng bật JavaScript để sử dụng website.
+        </noscript>
+
+        <button onclick="alert('Chào mừng bạn đến với THIEN NHI CAMERA STORE!')">
+            Kiểm tra JavaScript
+        </button>
+
+    </div>
+
+</body>
+</html>

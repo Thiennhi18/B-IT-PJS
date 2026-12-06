@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Exercise 10.3 - Advanced Selectors</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../js/jquery-3.1.1.min.js"></script>
+    </head>
+
+    <body>
+        <header>THIEN NHI CAMERA STORE</header>
+
+        <!-- Nội dung bài thực hành -->
+        <main>
+            <h1>Exercise 10.3 - Advanced Selectors</h1>
+            <h2>Registration – Đăng ký thành viên</h2>
+            <div>
+                <button id="password">:password</button>
+                <button id="nth">:nth-child(4n)</button>
+                <button id="contains">:contains("word")</button>
+            </div>
+            <div id="status" class="status"></div>
+            <form class="formbox">
+                <label for="username">User Name</label>
+                <input id="username" placeholder="Họ và tên">
+                <label for="email">Email</label>
+                <input id="email" placeholder="Email">
+                <label for="pass1">Password</label>
+                <input id="pass1" type="password" placeholder="Mật khẩu">
+                <label for="pass2">Password Again</label>
+                <input id="pass2" type="password" placeholder="Nhập lại mật khẩu">
+                <button>Register</button>
+            </form>
+
+            <footer>Nguyễn Thanh Thiên Nhi · MSSV: 88252020458<br><a href="../index.html">← Danh sách Lab 10</a></footer>
+        </main>
+
+        <!-- Mã JavaScript của bài -->
+        <script src="js/lab10-walkthrough03.js"></script>
+    </body>
+</html>

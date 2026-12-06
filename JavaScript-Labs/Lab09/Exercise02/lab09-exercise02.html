@@ -1,0 +1,172 @@
+﻿
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 9.2 - DOM Family Relations</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            color: #493628;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 1000px;
+            background-color: white;
+            margin: auto;
+            padding: 25px;
+            border: 1px solid #c9b8a5;
+            border-radius: 12px;
+        }
+
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 15px;
+            border: 1px solid #c9b8a5;
+            border-radius: 8px;
+            font-size: 16px;
+            background-color: #f5f1eb;
+        }
+
+        #stories {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .product {
+            flex: 1 1 180px;
+            background-color: #f5f1eb;
+            border: 1px solid #c9b8a5;
+            border-radius: 8px;
+            padding: 15px;
+        }
+
+        button {
+            background-color: #493628;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+        }
+
+        #features {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            background-color: #493628;
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            gap: 10px;
+        }
+
+        .count-number {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        footer {
+            margin-top: 25px;
+        }
+
+        @media (max-width: 600px) {
+            #features {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="container">
+
+        <h2>Exercise 9.2 - DOM Family Relations</h2>
+
+        <div id="first">
+
+            <h1 id="pageTitle">DOM Example</h1>
+
+            <p>Khám phá <strong>cửa hàng máy ảnh</strong>
+                bằng JavaScript DOM.</p>
+
+            <p>
+                <textarea class="form-control"
+                    rows="6"
+                    id="msgArea"
+                    placeholder="Messages will show up here"></textarea>
+            </p>
+
+        </div>
+
+        <div id="stories">
+
+            <div class="product">
+                <h3>Fujifilm X-T2</h3>
+                <p>12.500.000 VNĐ</p>
+                <button>View details</button>
+            </div>
+
+            <div class="product">
+                <h3>Sony A6000</h3>
+                <p>9.500.000 VNĐ</p>
+                <button>View details</button>
+            </div>
+
+            <div class="product">
+                <h3>Canon EOS M50</h3>
+                <p>11.000.000 VNĐ</p>
+                <button>View details</button>
+            </div>
+
+        </div>
+
+        <div id="features">
+
+            <div>
+                <div class="count-number">20000</div>
+                <span>Khách hàng</span>
+            </div>
+
+            <div>
+                <div class="count-number">24</div>
+                <span>Dòng máy ảnh</span>
+            </div>
+
+            <div>
+                <div class="count-number">48</div>
+                <span>Phụ kiện</span>
+            </div>
+
+            <div>
+                <div class="count-number">560</div>
+                <span>Đơn hàng</span>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>Nguyễn Thanh Thiên Nhi</p>
+            <p>MSSV: 88252020458</p>
+        </footer>
+
+    </div>
+
+    <script src="js/lab09-walkthrough02.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 9.4 - Simple Event Handling</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            color: #493628;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border: 1px solid #c9b8a5;
+            border-radius: 12px;
+        }
+
+        #mainImage {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 10px;
+            transition: filter 1.5s;
+        }
+
+        #content {
+            line-height: 1.8;
+            transition: opacity 1s;
+        }
+
+        .makeItGray {
+            filter: grayscale(100%);
+        }
+
+        .makeItNormal {
+            filter: none;
+            opacity: 1;
+        }
+
+        .makeItDisappear {
+            opacity: 0;
+        }
+
+        button {
+            background-color: #493628;
+            color: white;
+            padding: 12px 35px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #a17b50;
+        }
+
+        .price {
+            color: #b53636;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="container" id="main">
+
+        <h2>Exercise 9.4 - Simple Event Handling</h2>
+
+        <h3>Fujifilm X-T2</h3>
+
+        <img src="../../images/camera.jpg"
+             id="mainImage"
+             alt="Fujifilm X-T2">
+
+        <p class="price">12.500.000 VNĐ</p>
+
+        <p id="content">
+            Fujifilm X-T2 là dòng máy ảnh mirrorless
+            mang phong cách cổ điển, phù hợp với
+            những người yêu thích nhiếp ảnh,
+            chụp chân dung và du lịch.
+        </p>
+
+        <button id="testButton">Hide</button>
+
+        <p>Rê chuột vào hình ảnh để xem hiệu ứng.</p>
+
+        <hr>
+
+        <footer>
+            <p>Nguyễn Thanh Thiên Nhi</p>
+            <p>MSSV: 88252020458</p>
+        </footer>
+
+    </div>
+
+    <script src="js/lab09-walkthrough04.js"></script>
+
+</body>
+</html>

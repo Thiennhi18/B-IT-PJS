@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 8.5 - Browser Console</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #493628;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 700px;
+            margin: auto;
+            padding: 30px;
+            border: 1px solid #c9b8a5;
+            border-radius: 12px;
+        }
+
+        .note {
+            color: #8b5e34;
+        }
+
+        button {
+            background-color: #493628;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+
+    <script>
+        //alert("Hello World!");
+
+        console.log("script within the <head> element");
+        console.warn("oh no this is a warning");
+        console.error("panic!! error!!");
+    </script>
+
+</head>
+
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="container">
+
+        <h2>Exercise 8.5</h2>
+
+        <h3>Using the Browser Console</h3>
+
+        <p>Nguyễn Thanh Thiên Nhi</p>
+
+        <p>MSSV: 88252020458</p>
+
+        <hr>
+
+        <script src="js/hello.js"></script>
+
+        <noscript>
+            JavaScript đang bị tắt.
+        </noscript>
+
+        <p class="note">
+            Mở Browser Console để kiểm tra
+            biến và thông báo JavaScript.
+        </p>
+
+        <button onclick="console.log('Kiểm tra cửa hàng máy ảnh thành công!')">
+            Kiểm tra Console
+        </button>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,146 @@
+﻿
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exercise 9.8 - Form Validation</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            color: #493628;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 500px;
+            background-color: white;
+            margin: auto;
+            padding: 30px;
+            border: 1px solid #c9b8a5;
+            border-radius: 12px;
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+
+        input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 13px;
+            border: 1px solid #c9b8a5;
+            border-radius: 6px;
+            font-size: 16px;
+            background-color: white;
+            transition: background-color 0.3s;
+        }
+
+        input:focus {
+            outline: 2px solid #a17b50;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 25px;
+            padding: 14px;
+            border: none;
+            border-radius: 6px;
+            background-color: #493628;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a17b50;
+        }
+
+        .note {
+            color: #8b5e34;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        footer {
+            margin-top: 25px;
+        }
+    .hidden {
+    display: none;
+}
+
+.visible {
+    display: block;
+    background-color: #ffe5e5;
+    color: #b53636;
+    border: 1px solid #b53636;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+</style>
+
+    <script src="js/lab09-walkthrough08.js"></script>
+
+</head>
+
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="container">
+
+        <h2>Exercise 9.8 - Form Validation</h2>
+
+        <h3>Đăng ký tài khoản khách hàng</h3>
+
+        <p>Trở thành thành viên của cửa hàng máy ảnh.</p>
+
+        <form id="sampleForm" name="sampleForm"
+              method="post" action="#">
+
+            <label for="name">Họ và tên</label>
+            <input type="text" name="name" id="name"
+                   placeholder="Nhập họ và tên">
+
+            <label for="phone">Số điện thoại</label>
+            <input type="text" name="phone" id="phone"
+                   placeholder="Nhập số điện thoại">
+
+            <label for="email">Email</label>
+            <input type="text" name="email" id="email"
+                   placeholder="Nhập địa chỉ email">
+
+            <label for="pass">Mật khẩu</label>
+            <input type="password" name="pass" id="pass"
+                   placeholder="Nhập mật khẩu">
+
+            <button type="submit">Register - Đăng ký</button>
+
+        </form><div id="errors" class="hidden"></div>
+
+        <p class="note">
+            Nhấn vào ô nhập liệu hoặc sử dụng phím Tab
+            để kiểm tra sự kiện focus và blur.
+        </p>
+
+        <hr>
+
+        <footer>
+            <p>Nguyễn Thanh Thiên Nhi</p>
+            <p>MSSV: 88252020458</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 8.4 - Using NOSCRIPT</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #493628;
+        }
+
+        .product {
+            background-color: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border: 1px solid #c9b8a5;
+            border-radius: 12px;
+        }
+
+        .price {
+            color: #b53636;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .success {
+            color: green;
+            padding: 15px;
+        }
+
+        .warning {
+            background-color: #ffe5e5;
+            color: red;
+            padding: 15px;
+            border: 1px solid red;
+            border-radius: 6px;
+        }
+
+        button {
+            background-color: #493628;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="product">
+
+        <h2>Exercise 8.4 - Using NOSCRIPT</h2>
+
+        <h3>Fujifilm X-T2</h3>
+
+        <p>Máy ảnh dành cho người yêu nhiếp ảnh.</p>
+
+        <p class="price">12.500.000 VNĐ</p>
+
+        <div id="shopping"></div>
+
+        <script>
+            document.getElementById("shopping").innerHTML =
+                '<p class="success">Chức năng mua hàng đang hoạt động.</p>' +
+                '<button onclick="alert(\'Đã thêm máy ảnh vào giỏ hàng!\')">Thêm vào giỏ hàng</button>';
+        </script>
+
+        <noscript>
+            <p class="warning">
+                JavaScript đang bị tắt.
+                Vui lòng bật JavaScript để sử dụng
+                chức năng giỏ hàng.
+            </p>
+        </noscript>
+
+    </div>
+
+</body>
+</html>

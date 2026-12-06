@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exercise 9.5 - Responding to Load Events</title>
+
+    <style>
+        body {
+            background-color: #f5f1eb;
+            font-family: Arial, sans-serif;
+            color: #493628;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border: 1px solid #c9b8a5;
+            border-radius: 12px;
+        }
+
+        .movingDiv {
+            display: inline-block;
+            background-color: #f5f1eb;
+            border: 1px solid #c58b47;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 8px;
+            font-weight: bold;
+        }
+
+        .movingDiv:hover {
+            background-color: #493628;
+            color: white;
+        }
+
+        .note {
+            color: #8b5e34;
+            line-height: 1.8;
+            margin: 25px 0;
+        }
+    </style>
+
+    <script src="js/lab09-walkthrough05.js"></script>
+
+</head>
+
+<body>
+
+    <h1>THIEN NHI CAMERA STORE</h1>
+
+    <div class="container">
+
+        <h2>Exercise 9.5 - Responding to Load Events</h2>
+
+        <h3>DOM Timing</h3>
+
+        <p>Kiểm tra thời điểm tải các phần tử HTML.</p>
+
+        <script>
+            for (var count = 1; count < 6; count++) {
+                document.write(outputBox(count));
+            }
+        </script>
+
+        <p class="note">
+            Sử dụng sự kiện load để thực thi JavaScript
+            sau khi trang web được tải hoàn tất.
+        </p>
+
+        <hr>
+
+        <p>Nguyễn Thanh Thiên Nhi</p>
+
+        <p>MSSV: 88252020458</p>
+
+    </div>
+
+</body>
+</html>

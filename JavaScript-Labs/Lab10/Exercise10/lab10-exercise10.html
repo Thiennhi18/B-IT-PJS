@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Exercise 10.10 - jqXHR Handling</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../js/jquery-3.1.1.min.js"></script>
+    </head>
+
+    <body>
+        <header>THIEN NHI CAMERA STORE</header>
+
+        <!-- Nội dung bài thực hành -->
+        <main>
+            <h1>Exercise 10.10 - jqXHR Handling</h1>
+            <p>Kiểm tra các callback .done(), .fail() và .always().</p>
+            <button id="consume">Consume – dịch vụ gốc</button>
+            <button id="local">GET – dữ liệu mẫu cục bộ</button>
+            <button id="fail">Test Error – yêu cầu sai</button>
+            <div id="status" class="status">Chưa gửi yêu cầu</div>
+            <div class="animLoading" style="display:none">
+                <img src="../images/ajax-loader.gif" alt="Loading">
+                Đang tải...
+            </div>
+            <div id="results">
+                <ul></ul>
+            </div>
+            <p class="muted">Dữ liệu mẫu cục bộ và đường dẫn sai được tạo riêng để kiểm thử hai nhánh thành công/thất bại.</p>
+            <footer>Nguyễn Thanh Thiên Nhi · MSSV: 88252020458<br><a href="../index.html">← Danh sách Lab 10</a></footer>
+        </main>
+
+        <!-- Mã JavaScript của bài -->
+        <script src="js/lab10-walkthrough10.js"></script>
+    </body>
+</html>
